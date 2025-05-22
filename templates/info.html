@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Breast Cancer Awareness{% endblock %}
+
+{% block content %}
+<div class="page-card">
+    <h1><i class="fas fa-ribbon"></i> Breast Cancer Information</h1>
+    <p>
+        Breast cancer is a disease where cells in the breast grow out of control. It can affect anyone, regardless of gender or age,
+        although it's more common in women. Early detection and awareness significantly increase chances of recovery.
+    </p>
+
+    <ul>
+        <li>🔬 <strong>What is Breast Cancer?</strong> – <a href="https://en.wikipedia.org/wiki/Breast_cancer" target="_blank">Wikipedia Article</a></li>
+        <li>🧬 <strong>Symptoms & Diagnosis</strong> – <a href="https://www.cancer.org/cancer/breast-cancer/about.html" target="_blank">American Cancer Society</a></li>
+        <li>🩺 <strong>Prevention & Screening</strong> – <a href="https://www.who.int/news-room/fact-sheets/detail/breast-cancer" target="_blank">WHO Fact Sheet</a></li>
+        <li>📘 <strong>How to do Self-Exams</strong> – <a href="https://www.nationalbreastcancer.org/breast-self-exam/" target="_blank">NBCF Guide</a></li>
+    </ul>
+
+    <a href="{{ url_for('home') }}" class="button-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+</div>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}Prediction Result{% endblock %}
+
+{% block content %}
+<div class="page-card">
+    <h1>Prediction Result</h1>
+    
+    <img src="{{ url_for('static', filename='uploads/' + filename) }}" alt="Uploaded Image" style="max-width:100%; border-radius:10px;">
+    
+    <p class="prediction">
+        The image is classified as: <strong>{{ prediction }}</strong>
+    </p>
+    
+    <p class="confidence">
+        Confidence: <strong>{{ confidence|round(2) }}%</strong>
+    </p>
+    
+    <p class="warning">
+        ⚠️ This is an AI-assisted prediction and should not be used for clinical diagnosis.
+    </p>
+    
+    <a href="{{ url_for('home') }}">
+        <button><i class="fas fa-home"></i> Go to Home</button>
+    </a>
+</div>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}Support the Cause{% endblock %}
+
+{% block content %}
+<div class="page-card">
+    <h1><i class="fas fa-heart"></i> Donate to Support</h1>
+    <p>
+        Your contributions can help spread awareness, fund screenings, and support those in need. Consider donating to these trusted organizations:
+    </p>
+
+    <ul>
+        <li>🇮🇳 <strong>Indian Cancer Society</strong> – <a href="https://www.indiancancersociety.org/" target="_blank">Visit Website</a></li>
+        <li>🇮🇳 <strong>CanSupport</strong> – <a href="https://www.cansupport.org/" target="_blank">Visit Website</a></li>
+        <li>🇮🇳 <strong>V Care Foundation</strong> – <a href="https://www.vcarecancer.org/" target="_blank">Visit Website</a></li>
+        <li>🌍 <strong>Breast Cancer Research Foundation (Global)</strong> – <a href="https://www.bcrf.org/" target="_blank">Visit Website</a></li>
+    </ul>
+
+    <a href="{{ url_for('home') }}" class="button-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+</div>
+{% endblock %}
